@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Axenora soundwave mark — 4 rounded equalizer bars, centered in the 108dp adaptive safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- bar 1 (short) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M33,48 L39,48 A3,3 0 0,1 42,51 L42,57 A3,3 0 0,1 39,60 L33,60 A3,3 0 0,1 30,57 L30,51 A3,3 0 0,1 33,48 Z" />
+    <!-- bar 2 (tall) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47,36 L53,36 A3,3 0 0,1 56,39 L56,69 A3,3 0 0,1 53,72 L47,72 A3,3 0 0,1 44,69 L44,39 A3,3 0 0,1 47,36 Z" />
+    <!-- bar 3 (medium, accent violet) -->
+    <path
+        android:fillColor="#FFC4B5FD"
+        android:pathData="M61,42 L67,42 A3,3 0 0,1 70,45 L70,63 A3,3 0 0,1 67,66 L61,66 A3,3 0 0,1 58,63 L58,45 A3,3 0 0,1 61,42 Z" />
+    <!-- bar 4 (short) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M75,50 L81,50 A3,3 0 0,1 84,53 L84,55 A3,3 0 0,1 81,58 L75,58 A3,3 0 0,1 72,55 L72,53 A3,3 0 0,1 75,50 Z" />
+</vector>
